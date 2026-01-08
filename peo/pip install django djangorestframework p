@@ -1,0 +1,3 @@
+pip install django djangorestframework psycopg[binary] python-decouple djangorestframework-simplejwt django-cors-headers
+pip freeze > requirements.txt
+
